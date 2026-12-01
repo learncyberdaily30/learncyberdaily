@@ -1,7 +1,27 @@
 {
-  "updated": "2026-11-30",
-  "tip": "Back up important data using the 3-2-1 rule: 3 copies, 2 media types, 1 offsite.",
+  "updated": "2026-12-01",
+  "tip": "Check logs, not just alerts. Context turns a noisy alert into an investigation.",
   "kev": [
+    {
+      "cve": "CVE-2026-61500",
+      "vendor": "Rejetto",
+      "product": "HTTP File Server (HFS)",
+      "name": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
+      "added": "2026-11-30",
+      "due": "2026-12-03",
+      "ransomware": "Unknown",
+      "summary": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values…"
+    },
+    {
+      "cve": "CVE-2026-125160",
+      "vendor": "TYPO3",
+      "product": "TYPO3 CMS",
+      "name": "TYPO3 CMS Information Disclosure Vulnerability",
+      "added": "2026-11-30",
+      "due": "2026-12-14",
+      "ransomware": "Unknown",
+      "summary": "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacker-uploade…"
+    },
     {
       "cve": "CVE-2026-136716",
       "vendor": "Drupal",
@@ -41,34 +61,26 @@
       "due": "2026-11-28",
       "ransomware": "Unknown",
       "summary": "Vates Xen Orchestra contains an improper validation of specified type of input vulnerability that could allow an unauthenticated attacker to bypass authentication and perform actions with administrative privileges via a specially…"
-    },
-    {
-      "cve": "CVE-2026-133324",
-      "vendor": "Mitel",
-      "product": "MiCollab",
-      "name": "Mitel MiCollab Not Failing Securely Vulnerability",
-      "added": "2026-11-25",
-      "due": "2026-11-28",
-      "ransomware": "Unknown",
-      "summary": "Mitel MiCollab contains a not failing securely vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to bypass authentication controls and perform unauthorized actions."
-    },
-    {
-      "cve": "CVE-2026-133323",
-      "vendor": "Mitel",
-      "product": "MiCollab",
-      "name": "Mitel MiCollab OS Command Injection Vulnerability",
-      "added": "2026-11-25",
-      "due": "2026-11-28",
-      "ransomware": "Unknown",
-      "summary": "Mitel MiCollab contains an improper neutralization of special elements used in an OS command (OS command injection) vulnerability in its Audio, Web, and Video Conferencing (AWV) component that could allow an unauthenticated attac…"
     }
   ],
   "critical_cves": [
     {
-      "cve": "CVE-2026-138165",
-      "published": "2026-11-29",
+      "cve": "CVE-2026-138355",
+      "published": "2026-11-30",
       "score": 10.0,
-      "summary": "A flaw has been found in D-Link R15 up to 1.22. Affected is an unknown function of the file /flupl/nodered of the component Upload Handler. Executing a manipulation of the argument filename can lead to os command injection. The a…"
+      "summary": "A vulnerability has been found in D-Link R95 1.04B04Beta. This impacts the function SetTriggerPPPoEValidate of the file /bin/ssi of the component DHMAPI SOAP Handler. The manipulation of the argument Username leads to os command…"
+    },
+    {
+      "cve": "CVE-2026-138391",
+      "published": "2026-11-30",
+      "score": 10.0,
+      "summary": "A vulnerability has been found in D-Link DI-8100 16.07.26A1. Affected by this issue is the function httpd_do_recv of the file /usr/sbin/jhttpd. The manipulation leads to heap-based buffer overflow. The attack may be initiated rem…"
+    },
+    {
+      "cve": "CVE-2026-138407",
+      "published": "2026-11-30",
+      "score": 10.0,
+      "summary": "A vulnerability has been found in Beetel 777VR1 Broadband Router 01.00.09/01.00.09_55. This issue affects some unknown processing of the component Router Management Console. The manipulation leads to improper authentication. It i…"
     },
     {
       "cve": "CVE-2026-138223",
@@ -77,22 +89,10 @@
       "summary": "A security vulnerability has been detected in David-Crty Databasement up to 1.7.12. This impacts the function toast of the file app/Traits/Toast.php of the component Toast Notification Helper. The manipulation of the argument ico…"
     },
     {
-      "cve": "CVE-2026-138225",
+      "cve": "CVE-2026-138227",
       "published": "2026-11-29",
       "score": 10.0,
-      "summary": "A flaw has been found in D-Link R95 1.04B04Beta. Affected by this vulnerability is the function SetQoSHostInfo of the file /bin/ssi of the component DHMAPI SOAP Interface. This manipulation of the argument Hostname causes os comm…"
-    },
-    {
-      "cve": "CVE-2026-138226",
-      "published": "2026-11-29",
-      "score": 10.0,
-      "summary": "A vulnerability has been found in D-Link R95 1.04B04Beta. Affected by this issue is the function SetSecureDNSSettings of the file /bin/ssi of the component DHMAPI SOAP interface. Such manipulation of the argument URI leads to os…"
-    },
-    {
-      "cve": "CVE-2026-138005",
-      "published": "2026-11-28",
-      "score": 10.0,
-      "summary": "A vulnerability was detected in TRENDnet TEW-751DR 1.03B01. Affected by this vulnerability is the function gena.php::GENA_notify_init of the file htdocs/upnpinc/gena.php of the component UPnP Event Handler. Performing a manipulat…"
+      "summary": "A vulnerability was found in D-Link R95 1.04B04Beta. This affects the function SetTimeSettings of the file /bin/ssi of the component DHMAPI. Performing a manipulation of the argument TZLocation results in os command injection. Re…"
     }
   ],
   "sources": {
