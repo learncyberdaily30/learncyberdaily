@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-01",
-  "tip": "Check logs, not just alerts. Context turns a noisy alert into an investigation.",
+  "updated": "2026-12-02",
+  "tip": "In Wireshark, start with display filters like ip.addr == x.x.x.x to cut the noise.",
   "kev": [
     {
       "cve": "CVE-2026-61500",
