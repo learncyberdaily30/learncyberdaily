@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-05",
-  "tip": "Verify AI answers against official docs. LLMs can sound confident and still be wrong.",
+  "updated": "2026-12-06",
+  "tip": "Learn the MITRE ATT&CK matrix. It is the common language of blue and red teams.",
   "kev": [
     {
       "cve": "CVE-2026-80326",
@@ -65,34 +65,34 @@
   ],
   "critical_cves": [
     {
-      "cve": "CVE-2026-144884",
-      "published": "2026-12-04",
+      "cve": "CVE-2026-145650",
+      "published": "2026-12-06",
       "score": 10.0,
-      "summary": "A vulnerability was determined in D-Link DIR-505 1.10B02. The affected element is the function get_input_entries of the file webfile_cgi.cgi of the component Web UI. Executing a manipulation can lead to stack-based buffer overflo…"
+      "summary": "pnpm from 12.0.0 before 12.10.0 contains a path traversal vulnerability that allows malicious dependencies to write files outside the store via a crafted manifest version string. When enable-global-virtual-store is enabled, fresh…"
     },
     {
-      "cve": "CVE-2026-13136",
-      "published": "2026-12-03",
+      "cve": "CVE-2026-145672",
+      "published": "2026-12-06",
       "score": 10.0,
-      "summary": "An incorrect authorization in the remote service of Synology MailPlus Server before 4.0.1-21663 and 4.0.1-31663 allows remote attackers to read or write arbitrary files and conduct denial-of-service attacks in DSM."
+      "summary": "BerriAI LiteLLM before 1.103.10, 1.104.x before 1.104.8, 1.105.x before 1.105.6, and 1.106.x before 1.106.5 contains an unauthenticated file read vulnerability on Enterprise-licensed proxies, where callback parameters such as gcs…"
     },
     {
-      "cve": "CVE-2026-142475",
-      "published": "2026-12-03",
-      "score": 9.9,
-      "summary": "A vulnerability was determined in Shenzhen Hugsun Technology HS86Pro14 E1010.667.FE. This affects an unknown part of the file /vendor/etc/init/hw/init.rk30board.rc of the component flash_img vendor_init Service. Executing a manip…"
+      "cve": "CVE-2026-144988",
+      "published": "2026-12-05",
+      "score": 10.0,
+      "summary": "A vulnerability has been found in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. This affects the function Form_Login of the file /bin/lighttpd. The manipulation of the argument authCode leads to improper authentication. Remote exploit…"
     },
     {
-      "cve": "CVE-2026-18919",
-      "published": "2026-12-03",
-      "score": 9.9,
-      "summary": "An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbi…"
+      "cve": "CVE-2026-144990",
+      "published": "2026-12-05",
+      "score": 10.0,
+      "summary": "A vulnerability was found in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. This impacts the function NTPSyncWithHost in the library lib/cste_modules/system.so. The manipulation of the argument hostTime results in os command injection.…"
     },
     {
-      "cve": "CVE-2026-80325",
-      "published": "2026-12-02",
-      "score": 9.9,
-      "summary": "Incorrect Permission Assignment for Critical Resource vulnerability in PingIDM allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthori…"
+      "cve": "CVE-2026-144994",
+      "published": "2026-12-05",
+      "score": 10.0,
+      "summary": "A security flaw has been discovered in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. Affected by this issue is some unknown functionality of the file web_cste/cgi-bin/downloadFlile.cgi. Performing a manipulation of the argument QUERY_…"
     }
   ],
   "sources": {
