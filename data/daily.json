@@ -1,86 +1,80 @@
 {
-  "updated": "2026-12-09",
-  "tip": "Disable unused services and ports. Every open door is attack surface.",
+  "updated": "2026-12-10",
+  "tip": "Treat unexpected urgency in an email or call as a red flag for social engineering.",
   "kev": [
     {
-      "cve": "CVE-2026-145693",
+      "cve": "CVE-2026-52910",
+      "vendor": "Linux",
+      "product": "Kernel",
+      "name": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
+      "added": "2026-12-09",
+      "due": "2026-12-12",
+      "ransomware": "Unknown",
+      "summary": "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in use-after-free and mem…"
+    },
+    {
+      "cve": "CVE-2026-23871",
+      "vendor": "Meta Platforms",
+      "product": "WhatsApp",
+      "name": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
+      "added": "2026-12-09",
+      "due": "2026-12-23",
+      "ransomware": "Unknown",
+      "summary": "Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to…"
+    },
+    {
+      "cve": "CVE-2026-145717",
+      "vendor": "F5",
+      "product": "BIG-IP APM",
+      "name": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
+      "added": "2026-12-09",
+      "due": "2026-12-12",
+      "ransomware": "Unknown",
+      "summary": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unau…"
+    },
+    {
+      "cve": "CVE-2026-144435",
+      "vendor": "F5",
+      "product": "AI Guardrails and Red Team",
+      "name": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
+      "added": "2026-12-09",
+      "due": "2026-12-23",
+      "ransomware": "Unknown",
+      "summary": "F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high-level ad…"
+    },
+    {
+      "cve": "CVE-2026-142748",
       "vendor": "Microsoft",
-      "product": "Exchange Server",
-      "name": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerabil…",
-      "added": "2026-12-07",
-      "due": "2026-12-10",
+      "product": ".NET Framework",
+      "name": "Microsoft .NET Framework Code Injection Vulnerability",
+      "added": "2026-12-09",
+      "due": "2026-12-12",
       "ransomware": "Unknown",
-      "summary": "Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by a user in…"
+      "summary": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by…"
     },
     {
-      "cve": "CVE-2026-80326",
-      "vendor": "Ping Identity",
-      "product": "PingIDM",
-      "name": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
-      "added": "2026-12-04",
-      "due": "2026-12-07",
+      "cve": "CVE-2026-131530",
+      "vendor": "Cisco",
+      "product": "Secure Email Gateway",
+      "name": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
+      "added": "2026-12-09",
+      "due": "2026-12-12",
       "ransomware": "Unknown",
-      "summary": "Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elev…"
-    },
-    {
-      "cve": "CVE-2026-80325",
-      "vendor": "Ping Identity",
-      "product": "PingIDM",
-      "name": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
-      "added": "2026-12-04",
-      "due": "2026-12-07",
-      "ransomware": "Unknown",
-      "summary": "Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could al…"
-    },
-    {
-      "cve": "CVE-2026-139934",
-      "vendor": "Microsoft",
-      "product": "Azure API Management (APIM)",
-      "name": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
-      "added": "2026-12-04",
-      "due": "2026-12-07",
-      "ransomware": "Unknown",
-      "summary": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized admini…"
-    },
-    {
-      "cve": "CVE-2026-87887",
-      "vendor": "Acronis",
-      "product": "Acronis Backup",
-      "name": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
-      "added": "2026-12-03",
-      "due": "2026-12-17",
-      "ransomware": "Unknown",
-      "summary": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure."
-    },
-    {
-      "cve": "CVE-2026-61500",
-      "vendor": "Rejetto",
-      "product": "HTTP File Server (HFS)",
-      "name": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
-      "added": "2026-11-30",
-      "due": "2026-12-03",
-      "ransomware": "Unknown",
-      "summary": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values…"
+      "summary": "Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directives in dynamically evaluated code vulnerability in the Anti-Spam engine's email-header parsing logic. An unauthenticated remote a…"
     }
   ],
   "critical_cves": [
     {
-      "cve": "CVE-2026-120171",
-      "published": "2026-12-08",
+      "cve": "CVE-2026-148955",
+      "published": "2026-12-10",
       "score": 10.0,
-      "summary": "A configuration issue in affected SAP Commerce Cloud deployments resulted in unintended external access to a component within the environment. An unauthenticated attacker could use this access to perform unauthorized operations,…"
+      "summary": "A security flaw has been discovered in D-Link DIR-2150 1.06B01. This affects the function wfaStaCliCommand of the file /sbin/wfa_dut. Performing a manipulation results in os command injection. The attack may be initiated remotely…"
     },
     {
       "cve": "CVE-2026-145767",
       "published": "2026-12-07",
       "score": 10.0,
       "summary": "A vulnerability has been found in Edimax BR-6288ACL 1.12. Impacted is the function formAccept of the file /goform/formAccept. Such manipulation of the argument submit-url leads to command injection. The attack may be performed fr…"
-    },
-    {
-      "cve": "CVE-2026-145769",
-      "published": "2026-12-07",
-      "score": 10.0,
-      "summary": "A vulnerability was determined in Edimax BR-6288ACL up to 1.12. The impacted element is an unknown function of the file /goform/formWlanMP. Executing a manipulation of the argument e2pTxFreqOffset can lead to os command injection…"
     },
     {
       "cve": "CVE-2026-145771",
@@ -93,6 +87,12 @@
       "published": "2026-12-07",
       "score": 10.0,
       "summary": "A flaw has been found in Edimax BR-6288ACL 1.12. Affected by this issue is the function mp of the file /goform/mp. Executing a manipulation of the argument command can lead to os command injection. It is possible to launch the at…"
+    },
+    {
+      "cve": "CVE-2026-145892",
+      "published": "2026-12-07",
+      "score": 10.0,
+      "summary": "A security vulnerability has been detected in D-Link DCS-6501LH 3.03.02. This affects the function ValidateAuthorizationHeader of the component RTSP Server. Such manipulation of the argument Username leads to stack-based buffer o…"
     }
   ],
   "sources": {
