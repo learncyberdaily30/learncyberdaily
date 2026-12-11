@@ -1,7 +1,47 @@
 {
-  "updated": "2026-12-10",
-  "tip": "Treat unexpected urgency in an email or call as a red flag for social engineering.",
+  "updated": "2026-12-11",
+  "tip": "Hash a file (SHA-256) before and after transfer to confirm integrity.",
   "kev": [
+    {
+      "cve": "CVE-2026-147577",
+      "vendor": "Fortinet",
+      "product": "FortiAnalyzer and FortiManager",
+      "name": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
+      "added": "2026-12-10",
+      "due": "2026-12-13",
+      "ransomware": "Unknown",
+      "summary": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests."
+    },
+    {
+      "cve": "CVE-2026-136858",
+      "vendor": "JetBrains",
+      "product": "TeamCity",
+      "name": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
+      "added": "2026-12-10",
+      "due": "2026-12-13",
+      "ransomware": "Unknown",
+      "summary": "JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build…"
+    },
+    {
+      "cve": "CVE-2026-105519",
+      "vendor": "Microsoft",
+      "product": "Windows",
+      "name": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
+      "added": "2026-12-10",
+      "due": "2026-12-13",
+      "ransomware": "Unknown",
+      "summary": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an a…"
+    },
+    {
+      "cve": "CVE-2026-0342",
+      "vendor": "Palo Alto Networks",
+      "product": "PAN-OS",
+      "name": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
+      "added": "2026-12-10",
+      "due": "2026-12-24",
+      "ransomware": "Unknown",
+      "summary": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to ma…"
+    },
     {
       "cve": "CVE-2026-52910",
       "vendor": "Linux",
@@ -21,78 +61,38 @@
       "due": "2026-12-23",
       "ransomware": "Unknown",
       "summary": "Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to…"
-    },
-    {
-      "cve": "CVE-2026-145717",
-      "vendor": "F5",
-      "product": "BIG-IP APM",
-      "name": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
-      "added": "2026-12-09",
-      "due": "2026-12-12",
-      "ransomware": "Unknown",
-      "summary": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unau…"
-    },
-    {
-      "cve": "CVE-2026-144435",
-      "vendor": "F5",
-      "product": "AI Guardrails and Red Team",
-      "name": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
-      "added": "2026-12-09",
-      "due": "2026-12-23",
-      "ransomware": "Unknown",
-      "summary": "F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high-level ad…"
-    },
-    {
-      "cve": "CVE-2026-142748",
-      "vendor": "Microsoft",
-      "product": ".NET Framework",
-      "name": "Microsoft .NET Framework Code Injection Vulnerability",
-      "added": "2026-12-09",
-      "due": "2026-12-12",
-      "ransomware": "Unknown",
-      "summary": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by…"
-    },
-    {
-      "cve": "CVE-2026-131530",
-      "vendor": "Cisco",
-      "product": "Secure Email Gateway",
-      "name": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
-      "added": "2026-12-09",
-      "due": "2026-12-12",
-      "ransomware": "Unknown",
-      "summary": "Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directives in dynamically evaluated code vulnerability in the Anti-Spam engine's email-header parsing logic. An unauthenticated remote a…"
     }
   ],
   "critical_cves": [
     {
-      "cve": "CVE-2026-148955",
+      "cve": "CVE-2026-149307",
       "published": "2026-12-10",
       "score": 10.0,
-      "summary": "A security flaw has been discovered in D-Link DIR-2150 1.06B01. This affects the function wfaStaCliCommand of the file /sbin/wfa_dut. Performing a manipulation results in os command injection. The attack may be initiated remotely…"
+      "summary": "A vulnerability was found in D-Link DIR-868L 2.01b05/2.03b01/2.05/2.05WW/2.05b01. This issue affects some unknown processing of the file /etc/scripts/mydlink/MYDLINKMAIL.php of the component E-Mail Settings Handler. The manipulat…"
     },
     {
-      "cve": "CVE-2026-145767",
-      "published": "2026-12-07",
+      "cve": "CVE-2026-149308",
+      "published": "2026-12-10",
       "score": 10.0,
-      "summary": "A vulnerability has been found in Edimax BR-6288ACL 1.12. Impacted is the function formAccept of the file /goform/formAccept. Such manipulation of the argument submit-url leads to command injection. The attack may be performed fr…"
+      "summary": "A vulnerability was identified in D-Link DIR-868L 2.03b01. The affected element is an unknown function of the file /htdocs/cgibin of the component ssdpcgi. Such manipulation of the argument ST leads to os command injection. It is…"
     },
     {
-      "cve": "CVE-2026-145771",
-      "published": "2026-12-07",
+      "cve": "CVE-2026-149309",
+      "published": "2026-12-10",
       "score": 10.0,
-      "summary": "A security flaw has been discovered in Edimax BR-6288ACL up to 1.12. This impacts the function wlgetHiddenSSIDinfo5g of the file /goform/formWlbasic5G. The manipulation of the argument repeaterSSID results in os command injection…"
-    },
-    {
-      "cve": "CVE-2026-145858",
-      "published": "2026-12-07",
-      "score": 10.0,
-      "summary": "A flaw has been found in Edimax BR-6288ACL 1.12. Affected by this issue is the function mp of the file /goform/mp. Executing a manipulation of the argument command can lead to os command injection. It is possible to launch the at…"
+      "summary": "A vulnerability was determined in D-Link DIR-868L 2.03b01. Impacted is the function SetMACFilters2 of the component HNAP. This manipulation of the argument MacAddress causes os command injection. It is possible to initiate the at…"
     },
     {
       "cve": "CVE-2026-145892",
       "published": "2026-12-07",
       "score": 10.0,
       "summary": "A security vulnerability has been detected in D-Link DCS-6501LH 3.03.02. This affects the function ValidateAuthorizationHeader of the component RTSP Server. Such manipulation of the argument Username leads to stack-based buffer o…"
+    },
+    {
+      "cve": "CVE-2026-28333",
+      "published": "2026-12-10",
+      "score": 9.9,
+      "summary": "SolarWinds Web Help Desk was found to be affected by a remote code execution vulnerability when an injected malicious payload is processed by the application. User authentication is required."
     }
   ],
   "sources": {
