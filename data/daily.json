@@ -1,7 +1,17 @@
 {
-  "updated": "2026-12-11",
-  "tip": "Hash a file (SHA-256) before and after transfer to confirm integrity.",
+  "updated": "2026-12-12",
+  "tip": "Segment your network so one compromised device can't reach everything.",
   "kev": [
+    {
+      "cve": "CVE-2026-140097",
+      "vendor": "Vite",
+      "product": "Vite",
+      "name": "Vite Improper Encoding or Escaping of Output Vulnerability",
+      "added": "2026-12-11",
+      "due": "2026-12-14",
+      "ransomware": "Unknown",
+      "summary": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code executi…"
+    },
     {
       "cve": "CVE-2026-147577",
       "vendor": "Fortinet",
@@ -51,16 +61,6 @@
       "due": "2026-12-12",
       "ransomware": "Unknown",
       "summary": "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in use-after-free and mem…"
-    },
-    {
-      "cve": "CVE-2026-23871",
-      "vendor": "Meta Platforms",
-      "product": "WhatsApp",
-      "name": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
-      "added": "2026-12-09",
-      "due": "2026-12-23",
-      "ransomware": "Unknown",
-      "summary": "Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to…"
     }
   ],
   "critical_cves": [
@@ -69,12 +69,6 @@
       "published": "2026-12-10",
       "score": 10.0,
       "summary": "A vulnerability was found in D-Link DIR-868L 2.01b05/2.03b01/2.05/2.05WW/2.05b01. This issue affects some unknown processing of the file /etc/scripts/mydlink/MYDLINKMAIL.php of the component E-Mail Settings Handler. The manipulat…"
-    },
-    {
-      "cve": "CVE-2026-149308",
-      "published": "2026-12-10",
-      "score": 10.0,
-      "summary": "A vulnerability was identified in D-Link DIR-868L 2.03b01. The affected element is an unknown function of the file /htdocs/cgibin of the component ssdpcgi. Such manipulation of the argument ST leads to os command injection. It is…"
     },
     {
       "cve": "CVE-2026-149309",
@@ -89,10 +83,16 @@
       "summary": "A security vulnerability has been detected in D-Link DCS-6501LH 3.03.02. This affects the function ValidateAuthorizationHeader of the component RTSP Server. Such manipulation of the argument Username leads to stack-based buffer o…"
     },
     {
-      "cve": "CVE-2026-28333",
-      "published": "2026-12-10",
+      "cve": "CVE-2026-150314",
+      "published": "2026-12-11",
       "score": 9.9,
-      "summary": "SolarWinds Web Help Desk was found to be affected by a remote code execution vulnerability when an injected malicious payload is processed by the application. User authentication is required."
+      "summary": "Incus before 7.7.0 contains a privilege escalation vulnerability that allows restricted clients, incus-user local users, or OCI image authors to execute code as host root by injecting environment variables into the privileged con…"
+    },
+    {
+      "cve": "CVE-2026-150320",
+      "published": "2026-12-11",
+      "score": 9.9,
+      "summary": "Incus before 7.7.0 contains a privilege escalation vulnerability that allows restricted project users to read and write host devices by opening device nodes through the root file transfer helper. Attackers can import images or ba…"
     }
   ],
   "sources": {
