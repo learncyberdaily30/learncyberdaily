@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-12",
-  "tip": "Segment your network so one compromised device can't reach everything.",
+  "updated": "2026-12-13",
+  "tip": "Read the CVSS vector, not just the score. It explains how an attack works.",
   "kev": [
     {
       "cve": "CVE-2026-140097",
@@ -65,6 +65,24 @@
   ],
   "critical_cves": [
     {
+      "cve": "CVE-2026-150454",
+      "published": "2026-12-13",
+      "score": 10.0,
+      "summary": "A vulnerability has been found in NASA Core Flight System up to 7.0.2-rc2-oss. Affected by this issue is the function TO_LAB_ProcessGroundCommand of the file apps/to_lab/fsw/src/to_lab_dispatch.c. Such manipulation leads to impro…"
+    },
+    {
+      "cve": "CVE-2026-150458",
+      "published": "2026-12-13",
+      "score": 10.0,
+      "summary": "A security flaw has been discovered in BlackVue K970X Plus 1.003. Impacted is the function main of the file /res/System/www/blackvue_gps.cgi. The manipulation of the argument del results in stack-based buffer overflow. It is poss…"
+    },
+    {
+      "cve": "CVE-2026-150421",
+      "published": "2026-12-12",
+      "score": 10.0,
+      "summary": "A vulnerability was found in WAVLINK WL-WN570HA1-B and WL-WN570HA2 M_V260622. This impacts an unknown function of the file /protocol.csp of the component Login Handler. The manipulation results in missing authentication. The atta…"
+    },
+    {
       "cve": "CVE-2026-149307",
       "published": "2026-12-10",
       "score": 10.0,
@@ -75,24 +93,6 @@
       "published": "2026-12-10",
       "score": 10.0,
       "summary": "A vulnerability was determined in D-Link DIR-868L 2.03b01. Impacted is the function SetMACFilters2 of the component HNAP. This manipulation of the argument MacAddress causes os command injection. It is possible to initiate the at…"
-    },
-    {
-      "cve": "CVE-2026-145892",
-      "published": "2026-12-07",
-      "score": 10.0,
-      "summary": "A security vulnerability has been detected in D-Link DCS-6501LH 3.03.02. This affects the function ValidateAuthorizationHeader of the component RTSP Server. Such manipulation of the argument Username leads to stack-based buffer o…"
-    },
-    {
-      "cve": "CVE-2026-150314",
-      "published": "2026-12-11",
-      "score": 9.9,
-      "summary": "Incus before 7.7.0 contains a privilege escalation vulnerability that allows restricted clients, incus-user local users, or OCI image authors to execute code as host root by injecting environment variables into the privileged con…"
-    },
-    {
-      "cve": "CVE-2026-150320",
-      "published": "2026-12-11",
-      "score": 9.9,
-      "summary": "Incus before 7.7.0 contains a privilege escalation vulnerability that allows restricted project users to read and write host devices by opening device nodes through the root file transfer helper. Attackers can import images or ba…"
     }
   ],
   "sources": {
