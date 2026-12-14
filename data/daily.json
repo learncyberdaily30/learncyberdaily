@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-13",
-  "tip": "Read the CVSS vector, not just the score. It explains how an attack works.",
+  "updated": "2026-12-14",
+  "tip": "Keep an asset inventory. You can't protect what you don't know you have.",
   "kev": [
     {
       "cve": "CVE-2026-140097",
