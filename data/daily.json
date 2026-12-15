@@ -1,7 +1,27 @@
 {
-  "updated": "2026-12-14",
-  "tip": "Keep an asset inventory. You can't protect what you don't know you have.",
+  "updated": "2026-12-15",
+  "tip": "Document every incident step. Good notes make post-incident reviews valuable.",
   "kev": [
+    {
+      "cve": "CVE-2026-142119",
+      "vendor": "ONLYOFFICE",
+      "product": "Workspace",
+      "name": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
+      "added": "2026-12-15",
+      "due": "2026-12-18",
+      "ransomware": "Unknown",
+      "summary": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data, allowing an u…"
+    },
+    {
+      "cve": "CVE-2026-123903",
+      "vendor": "Broadcom",
+      "product": "VMware vCenter Server",
+      "name": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
+      "added": "2026-12-15",
+      "due": "2026-12-18",
+      "ransomware": "Unknown",
+      "summary": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and pe…"
+    },
     {
       "cve": "CVE-2026-140097",
       "vendor": "Vite",
@@ -41,58 +61,38 @@
       "due": "2026-12-13",
       "ransomware": "Unknown",
       "summary": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an a…"
-    },
-    {
-      "cve": "CVE-2026-0342",
-      "vendor": "Palo Alto Networks",
-      "product": "PAN-OS",
-      "name": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
-      "added": "2026-12-10",
-      "due": "2026-12-24",
-      "ransomware": "Unknown",
-      "summary": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to ma…"
-    },
-    {
-      "cve": "CVE-2026-52910",
-      "vendor": "Linux",
-      "product": "Kernel",
-      "name": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
-      "added": "2026-12-09",
-      "due": "2026-12-12",
-      "ransomware": "Unknown",
-      "summary": "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in use-after-free and mem…"
     }
   ],
   "critical_cves": [
     {
-      "cve": "CVE-2026-150454",
-      "published": "2026-12-13",
+      "cve": "CVE-2026-151571",
+      "published": "2026-12-15",
       "score": 10.0,
-      "summary": "A vulnerability has been found in NASA Core Flight System up to 7.0.2-rc2-oss. Affected by this issue is the function TO_LAB_ProcessGroundCommand of the file apps/to_lab/fsw/src/to_lab_dispatch.c. Such manipulation leads to impro…"
+      "summary": "A vulnerability was determined in D-Link DIR-651 1.10NA B02. This vulnerability affects unknown code of the file /mp_mode.ccp. This manipulation of the argument resetLed causes missing authorization. The attack can be initiated r…"
     },
     {
-      "cve": "CVE-2026-150458",
-      "published": "2026-12-13",
+      "cve": "CVE-2026-151621",
+      "published": "2026-12-15",
       "score": 10.0,
-      "summary": "A security flaw has been discovered in BlackVue K970X Plus 1.003. Impacted is the function main of the file /res/System/www/blackvue_gps.cgi. The manipulation of the argument del results in stack-based buffer overflow. It is poss…"
+      "summary": "A weakness has been identified in Belkin F7D4301 1.00.30. This issue affects some unknown processing of the component HTTP Web Management Server. This manipulation causes missing authentication. The attack may be initiated remote…"
     },
     {
-      "cve": "CVE-2026-150421",
-      "published": "2026-12-12",
+      "cve": "CVE-2026-151622",
+      "published": "2026-12-15",
       "score": 10.0,
-      "summary": "A vulnerability was found in WAVLINK WL-WN570HA1-B and WL-WN570HA2 M_V260622. This impacts an unknown function of the file /protocol.csp of the component Login Handler. The manipulation results in missing authentication. The atta…"
+      "summary": "A security vulnerability has been detected in Linksys WRT54GL 4.30.18. Impacted is an unknown function of the component httpd. Such manipulation leads to missing authentication. The attack may be launched remotely. The exploit ha…"
     },
     {
-      "cve": "CVE-2026-149307",
-      "published": "2026-12-10",
+      "cve": "CVE-2026-151623",
+      "published": "2026-12-15",
       "score": 10.0,
-      "summary": "A vulnerability was found in D-Link DIR-868L 2.01b05/2.03b01/2.05/2.05WW/2.05b01. This issue affects some unknown processing of the file /etc/scripts/mydlink/MYDLINKMAIL.php of the component E-Mail Settings Handler. The manipulat…"
+      "summary": "A vulnerability was detected in Linksys E2500 2.0.00.001. The affected element is an unknown function of the component httpd. Performing a manipulation of the argument http_passwd results in missing authentication. Remote exploit…"
     },
     {
-      "cve": "CVE-2026-149309",
-      "published": "2026-12-10",
+      "cve": "CVE-2026-152160",
+      "published": "2026-12-15",
       "score": 10.0,
-      "summary": "A vulnerability was determined in D-Link DIR-868L 2.03b01. Impacted is the function SetMACFilters2 of the component HNAP. This manipulation of the argument MacAddress causes os command injection. It is possible to initiate the at…"
+      "summary": "A vulnerability has been found in Netis NC63 3.0.0.3327. Affected by this issue is some unknown functionality of the component Wake-on-LAN/WPS-PIN. Such manipulation of the argument wakeup_mac/pin_host leads to os command injecti…"
     }
   ],
   "sources": {
