@@ -1,66 +1,66 @@
 {
-  "updated": "2026-12-16",
-  "tip": "Use HTTPS everywhere and check certificate warnings instead of clicking through.",
+  "updated": "2026-12-17",
+  "tip": "Rotate and revoke leaked secrets immediately; deleting the commit isn't enough.",
   "kev": [
     {
-      "cve": "CVE-2026-142119",
-      "vendor": "ONLYOFFICE",
-      "product": "Workspace",
-      "name": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
-      "added": "2026-12-15",
-      "due": "2026-12-18",
+      "cve": "CVE-2026-86934",
+      "vendor": "Claris",
+      "product": "FileMaker Server",
+      "name": "Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
+      "added": "2026-12-16",
+      "due": "2026-12-19",
       "ransomware": "Unknown",
-      "summary": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data, allowing an u…"
+      "summary": "Claris FileMaker Server contains an authorization bypass vulnerability that could allow a request containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publis…"
     },
     {
-      "cve": "CVE-2026-123903",
-      "vendor": "Broadcom",
-      "product": "VMware vCenter Server",
-      "name": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
-      "added": "2026-12-15",
-      "due": "2026-12-18",
+      "cve": "CVE-2026-58073",
+      "vendor": "Veeam",
+      "product": "Service Provider Console",
+      "name": "Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "added": "2026-12-16",
+      "due": "2026-12-19",
       "ransomware": "Unknown",
-      "summary": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and pe…"
+      "summary": "Veeam Service Provider Console contains an authentication bypass using an alternate path or channel vulnerability that could allow an unauthenticated attacker to impersonate a managed agent and obtain that agent’s credentials."
     },
     {
-      "cve": "CVE-2026-140097",
-      "vendor": "Vite",
-      "product": "Vite",
-      "name": "Vite Improper Encoding or Escaping of Output Vulnerability",
-      "added": "2026-12-11",
-      "due": "2026-12-14",
+      "cve": "CVE-2026-58072",
+      "vendor": "Veeam",
+      "product": "Service Provider Console",
+      "name": "Veeam Service Provider Console Path Traversal Vulnerability",
+      "added": "2026-12-16",
+      "due": "2026-12-19",
       "ransomware": "Unknown",
-      "summary": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code executi…"
+      "summary": "Veeam Service Provider Console contains a path traversal vulnerability that could allow an attacker to write arbitrary files to the management server, potentially resulting in remote code execution."
     },
     {
-      "cve": "CVE-2026-147577",
-      "vendor": "Fortinet",
-      "product": "FortiAnalyzer and FortiManager",
-      "name": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
-      "added": "2026-12-10",
-      "due": "2026-12-13",
+      "cve": "CVE-2026-41225",
+      "vendor": "F5",
+      "product": "BIG-IP",
+      "name": "F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
+      "added": "2026-12-16",
+      "due": "2026-12-19",
       "ransomware": "Unknown",
-      "summary": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests."
+      "summary": "F5 BIG-IP contains an incorrect use of privileged APIs vulnerability in iControl REST that could allow a highly privileged, authenticated attacker with at least the Manager role to create configuration objects that run arbitrary…"
     },
     {
-      "cve": "CVE-2026-136858",
-      "vendor": "JetBrains",
-      "product": "TeamCity",
-      "name": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
-      "added": "2026-12-10",
-      "due": "2026-12-13",
-      "ransomware": "Unknown",
-      "summary": "JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build…"
-    },
-    {
-      "cve": "CVE-2026-105519",
+      "cve": "CVE-2026-145705",
       "vendor": "Microsoft",
       "product": "Windows",
-      "name": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
-      "added": "2026-12-10",
-      "due": "2026-12-13",
+      "name": "Microsoft Windows Out-of-bounds Read Vulnerability",
+      "added": "2026-12-16",
+      "due": "2026-12-19",
       "ransomware": "Unknown",
-      "summary": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an a…"
+      "summary": "Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests."
+    },
+    {
+      "cve": "CVE-2026-142383",
+      "vendor": "Fortinet",
+      "product": "FortiWeb",
+      "name": "Fortinet FortiWeb Path Traversal Vulnerability",
+      "added": "2026-12-16",
+      "due": "2026-12-19",
+      "ransomware": "Unknown",
+      "summary": "Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator."
     }
   ],
   "critical_cves": [
@@ -71,28 +71,28 @@
       "summary": "A security vulnerability has been detected in Tenda AC6 15.03.05.16. Affected by this issue is some unknown functionality of the file /goform/fast_setting_internet_set of the component httpd. Such manipulation of the argument mac…"
     },
     {
-      "cve": "CVE-2026-151571",
-      "published": "2026-12-15",
+      "cve": "CVE-2026-153405",
+      "published": "2026-12-16",
       "score": 10.0,
-      "summary": "A vulnerability was determined in D-Link DIR-651 1.10NA B02. This vulnerability affects unknown code of the file /mp_mode.ccp. This manipulation of the argument resetLed causes missing authorization. The attack can be initiated r…"
+      "summary": "A vulnerability was determined in Tenda AC18 15.03.05.19. Affected is the function tpi_set_user_policy of the component netctrl. Executing a manipulation can lead to os command injection. The attack can be launched remotely. The…"
+    },
+    {
+      "cve": "CVE-2026-153406",
+      "published": "2026-12-16",
+      "score": 10.0,
+      "summary": "A vulnerability was identified in TOTOLINK EX200 5.2.3c.7200_B20190524. Affected by this vulnerability is the function setPasswordCfg of the file /tmp/loginAuth of the component Page Authentication. The manipulation of the argume…"
+    },
+    {
+      "cve": "CVE-2026-154160",
+      "published": "2026-12-16",
+      "score": 10.0,
+      "summary": "A vulnerability was identified in D-Link DIR-615 5.11RU. This vulnerability affects the function FUN_0042cf54 of the file /sbin/httpd of the component HTTP Request Handler. The manipulation of the argument SOAPAction leads to buf…"
     },
     {
       "cve": "CVE-2026-151621",
       "published": "2026-12-15",
       "score": 10.0,
       "summary": "A weakness has been identified in Belkin F7D4301 1.00.30. This issue affects some unknown processing of the component HTTP Web Management Server. This manipulation causes missing authentication. The attack may be initiated remote…"
-    },
-    {
-      "cve": "CVE-2026-151622",
-      "published": "2026-12-15",
-      "score": 10.0,
-      "summary": "A security vulnerability has been detected in Linksys WRT54GL 4.30.18. Impacted is an unknown function of the component httpd. Such manipulation leads to missing authentication. The attack may be launched remotely. The exploit ha…"
-    },
-    {
-      "cve": "CVE-2026-151623",
-      "published": "2026-12-15",
-      "score": 10.0,
-      "summary": "A vulnerability was detected in Linksys E2500 2.0.00.001. The affected element is an unknown function of the component httpd. Performing a manipulation of the argument http_passwd results in missing authentication. Remote exploit…"
     }
   ],
   "sources": {
