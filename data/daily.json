@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-19",
-  "tip": "Email headers (SPF, DKIM, DMARC) help you spot spoofed senders.",
+  "updated": "2026-12-20",
+  "tip": "Learn Linux command line basics. Most security tooling lives there.",
   "kev": [
     {
       "cve": "CVE-2026-155117",
