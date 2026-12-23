@@ -1,7 +1,27 @@
 {
-  "updated": "2026-12-22",
-  "tip": "Encrypt laptops and phones so a lost device is not a data breach.",
+  "updated": "2026-12-23",
+  "tip": "Review third-party app permissions regularly and remove what you don't use.",
   "kev": [
+    {
+      "cve": "CVE-2026-145459",
+      "vendor": "Apple",
+      "product": "iOS and iPadOS",
+      "name": "Apple iOS and iPadOS SQL Injection Vulnerability",
+      "added": "2026-12-22",
+      "due": "2026-12-25",
+      "ransomware": "Unknown",
+      "summary": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution."
+    },
+    {
+      "cve": "CVE-2026-138442",
+      "vendor": "ServiceNow",
+      "product": "ServiceNow AI Platform",
+      "name": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+      "added": "2026-12-22",
+      "due": "2026-12-25",
+      "ransomware": "Unknown",
+      "summary": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute a…"
+    },
     {
       "cve": "CVE-2026-155117",
       "vendor": "Mitel",
@@ -41,58 +61,38 @@
       "due": "2027-01-01",
       "ransomware": "Unknown",
       "summary": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation."
-    },
-    {
-      "cve": "CVE-2026-152070",
-      "vendor": "Acronis",
-      "product": "Acronis Backup",
-      "name": "Acronis Backup Improper Authorization Vulnerability",
-      "added": "2026-12-18",
-      "due": "2027-01-01",
-      "ransomware": "Unknown",
-      "summary": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation."
-    },
-    {
-      "cve": "CVE-2026-146888",
-      "vendor": "Mitel",
-      "product": "MiCollab",
-      "name": "Mitel MiCollab OS Command Injection Vulnerability",
-      "added": "2026-12-18",
-      "due": "2026-12-21",
-      "ransomware": "Unknown",
-      "summary": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input."
     }
   ],
   "critical_cves": [
     {
-      "cve": "CVE-2026-156196",
-      "published": "2026-12-21",
+      "cve": "CVE-2026-156587",
+      "published": "2026-12-22",
       "score": 10.0,
-      "summary": "A security vulnerability has been detected in TOTOLINK A720R 4.1.5cu.532_B20210610. The affected element is the function UploadCustomModule of the file /cgi-bin/cstecgi.cgi. Such manipulation of the argument File leads to missing…"
+      "summary": "A vulnerability was identified in TRENDnet TV-IP121W 1.1.1 Build 36. This impacts an unknown function. Such manipulation leads to hard-coded credentials. The attack may be performed from remote. The exploit is publicly available…"
     },
     {
-      "cve": "CVE-2026-156211",
-      "published": "2026-12-21",
+      "cve": "CVE-2026-156589",
+      "published": "2026-12-22",
       "score": 10.0,
-      "summary": "A vulnerability has been found in TOTOLINK X5000R 9.1.0cu.2350_B20230313/9.1.0cu.2415_B20250515. Affected by this vulnerability is an unknown functionality of the file /cgi-bin/cstecgi.cgi. Such manipulation of the argument p lea…"
+      "summary": "A weakness has been identified in TRENDnet TV-IP751WIC 1.03.03. Affected by this vulnerability is the function landap_authentication of the file /bin/lanconfig. Executing a manipulation can lead to stack-based buffer overflow. It…"
     },
     {
-      "cve": "CVE-2026-156212",
-      "published": "2026-12-21",
+      "cve": "CVE-2026-156833",
+      "published": "2026-12-22",
       "score": 10.0,
-      "summary": "A vulnerability was found in TOTOLINK A7100RU up to 7.4cu.2313_B20191024. Affected by this issue is the function setDiagnosisCfg of the file /cgi-bin/cstecgi.cgi. Performing a manipulation of the argument ip results in stack-base…"
+      "summary": "A weakness has been identified in D-Link DIR-882 4.0.1. This vulnerability affects the function stun_udp_conn_req_handle of the file /sbin/tr069 of the component TR-069 CWMP Client. Executing a manipulation can lead to stack-base…"
     },
     {
-      "cve": "CVE-2026-156226",
-      "published": "2026-12-21",
+      "cve": "CVE-2026-156354",
+      "published": "2026-12-22",
       "score": 10.0,
-      "summary": "A flaw has been found in Netis NC63 3.0.0.3327. The affected element is the function FUN_00402f84 of the file netis.cgi. This manipulation causes stack-based buffer overflow. Remote exploitation of the attack is possible. The exp…"
+      "summary": "A flaw has been found in D-Link DCS-933L 1.14.11. This affects the function landap_change_idpassword of the component lanconfig. This manipulation causes os command injection. The attack can be initiated remotely. The exploit has…"
     },
     {
-      "cve": "CVE-2026-156245",
-      "published": "2026-12-21",
+      "cve": "CVE-2026-156901",
+      "published": "2026-12-22",
       "score": 10.0,
-      "summary": "A flaw has been found in TRENDnet TEW-921DAP 2.13B02/2.18B03. This affects an unknown part of the file /www/cgi/ssi of the component Action Dispatcher. This manipulation causes missing authentication. The attack may be initiated…"
+      "summary": "A weakness has been identified in GL.iNet GL-MT3000, GL-MT6000, GL-MG1300, GL-E5800, GL-BE3600, GL-BE9300, GL-BE14000, GL-BE6500, GL-MT3600BE, GL-MT5000, GL-BE10000, GL-AX1800, GL-SFT1200, GL-X3000, GL-XE3000, GL-AXT1800, GL-X200…"
     }
   ],
   "sources": {
