@@ -1,7 +1,47 @@
 {
-  "updated": "2026-12-23",
-  "tip": "Review third-party app permissions regularly and remove what you don't use.",
+  "updated": "2026-12-24",
+  "tip": "Know your baseline. Anomaly detection starts with knowing what normal looks like.",
   "kev": [
+    {
+      "cve": "CVE-2026-156442",
+      "vendor": "Quantum",
+      "product": "CatDV",
+      "name": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+      "added": "2026-12-23",
+      "due": "2026-12-26",
+      "ransomware": "Unknown",
+      "summary": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the net…"
+    },
+    {
+      "cve": "CVE-2026-156441",
+      "vendor": "Quantum",
+      "product": "CatDV",
+      "name": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+      "added": "2026-12-23",
+      "due": "2026-12-26",
+      "ransomware": "Unknown",
+      "summary": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain…"
+    },
+    {
+      "cve": "CVE-2026-144980",
+      "vendor": "Six Apart",
+      "product": "Movable Type",
+      "name": "Six Apart Movable Type Observable Discrepancy Vulnerability",
+      "added": "2026-12-23",
+      "due": "2026-12-26",
+      "ransomware": "Unknown",
+      "summary": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints."
+    },
+    {
+      "cve": "CVE-2026-125615",
+      "vendor": "Six Apart",
+      "product": "Movable Type",
+      "name": "Six Apart Movable Type OS Command Injection Vulnerability",
+      "added": "2026-12-23",
+      "due": "2026-12-26",
+      "ransomware": "Unknown",
+      "summary": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request."
+    },
     {
       "cve": "CVE-2026-145459",
       "vendor": "Apple",
@@ -21,78 +61,38 @@
       "due": "2026-12-25",
       "ransomware": "Unknown",
       "summary": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute a…"
-    },
-    {
-      "cve": "CVE-2026-155117",
-      "vendor": "Mitel",
-      "product": "MiCollab",
-      "name": "Mitel MiCollab Untrusted Search Path Vulnerability",
-      "added": "2026-12-18",
-      "due": "2026-12-21",
-      "ransomware": "Unknown",
-      "summary": "Mitel MiCollab contains an untrusted search path vulnerability in the NuPoint Unified Messaging (NPM) component that could allow an authenticated local attacker to execute arbitrary commands with elevated privileges due to improp…"
-    },
-    {
-      "cve": "CVE-2026-155112",
-      "vendor": "Mitel",
-      "product": "MiCollab",
-      "name": "Mitel MiCollab OS Command Injection Vulnerability",
-      "added": "2026-12-18",
-      "due": "2026-12-21",
-      "ransomware": "Unknown",
-      "summary": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated attacker to execute arbitrary commands within the context of the system due…"
-    },
-    {
-      "cve": "CVE-2026-155111",
-      "vendor": "Mitel",
-      "product": "MiCollab",
-      "name": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
-      "added": "2026-12-18",
-      "due": "2026-12-21",
-      "ransomware": "Unknown",
-      "summary": "Mitel MiCollab contains an initialization of a resource with an insecure default vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute pre-staged malicious…"
-    },
-    {
-      "cve": "CVE-2026-152079",
-      "vendor": "Acronis",
-      "product": "Acronis Backup",
-      "name": "Acronis Backup OS Command Injection Vulnerability",
-      "added": "2026-12-18",
-      "due": "2027-01-01",
-      "ransomware": "Unknown",
-      "summary": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation."
     }
   ],
   "critical_cves": [
     {
-      "cve": "CVE-2026-156587",
-      "published": "2026-12-22",
+      "cve": "CVE-2026-158535",
+      "published": "2026-12-23",
       "score": 10.0,
-      "summary": "A vulnerability was identified in TRENDnet TV-IP121W 1.1.1 Build 36. This impacts an unknown function. Such manipulation leads to hard-coded credentials. The attack may be performed from remote. The exploit is publicly available…"
+      "summary": "A weakness has been identified in TOTOLINK N350RT 9.3.5u.6466_B20250825/9.3.5u.6468_84ad6c0_B20250827. Impacted is an unknown function of the file cstecgi.cgi. Executing a manipulation of the argument topicurl can lead to missing…"
     },
     {
-      "cve": "CVE-2026-156589",
-      "published": "2026-12-22",
+      "cve": "CVE-2026-158537",
+      "published": "2026-12-23",
       "score": 10.0,
-      "summary": "A weakness has been identified in TRENDnet TV-IP751WIC 1.03.03. Affected by this vulnerability is the function landap_authentication of the file /bin/lanconfig. Executing a manipulation can lead to stack-based buffer overflow. It…"
+      "summary": "A vulnerability was detected in Tenda FH1201 1.2.0.19(946). The impacted element is the function getwebuserpwd of the file /bin/httpd of the component Web Server. The manipulation of the argument mitPASSWORD results in improper a…"
     },
     {
-      "cve": "CVE-2026-156833",
-      "published": "2026-12-22",
+      "cve": "CVE-2026-158539",
+      "published": "2026-12-23",
       "score": 10.0,
-      "summary": "A weakness has been identified in D-Link DIR-882 4.0.1. This vulnerability affects the function stun_udp_conn_req_handle of the file /sbin/tr069 of the component TR-069 CWMP Client. Executing a manipulation can lead to stack-base…"
+      "summary": "A vulnerability has been found in D-Link DIR-823X 250416. This impacts an unknown function of the file /usr/sbin/goahead. Such manipulation of the argument sessionid leads to missing authentication. The attack may be launched rem…"
+    },
+    {
+      "cve": "CVE-2026-158540",
+      "published": "2026-12-23",
+      "score": 10.0,
+      "summary": "A vulnerability was found in Tenda AC8 02.03.01.90_multi. Affected is an unknown function of the file /goform/setWizard. Performing a manipulation of the argument wifiSSID/wifiPwd results in stack-based buffer overflow. Remote ex…"
     },
     {
       "cve": "CVE-2026-156354",
       "published": "2026-12-22",
       "score": 10.0,
       "summary": "A flaw has been found in D-Link DCS-933L 1.14.11. This affects the function landap_change_idpassword of the component lanconfig. This manipulation causes os command injection. The attack can be initiated remotely. The exploit has…"
-    },
-    {
-      "cve": "CVE-2026-156901",
-      "published": "2026-12-22",
-      "score": 10.0,
-      "summary": "A weakness has been identified in GL.iNet GL-MT3000, GL-MT6000, GL-MG1300, GL-E5800, GL-BE3600, GL-BE9300, GL-BE14000, GL-BE6500, GL-MT3600BE, GL-MT5000, GL-BE10000, GL-AX1800, GL-SFT1200, GL-X3000, GL-XE3000, GL-AXT1800, GL-X200…"
     }
   ],
   "sources": {
