@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24",
-  "tip": "Know your baseline. Anomaly detection starts with knowing what normal looks like.",
+  "updated": "2026-12-25",
+  "tip": "Stay curious and learn a little every day. Consistency beats cramming.",
   "kev": [
     {
       "cve": "CVE-2026-156442",
@@ -65,16 +65,22 @@
   ],
   "critical_cves": [
     {
+      "cve": "CVE-2026-159152",
+      "published": "2026-12-24",
+      "score": 10.0,
+      "summary": "facileManager before 6.0.11 contains a missing authentication vulnerability in the client-installer branch of admin-servers.php that allows unauthenticated attackers to retrieve stored ssh_* options. Attackers can request ssh=key…"
+    },
+    {
+      "cve": "CVE-2026-159443",
+      "published": "2026-12-24",
+      "score": 10.0,
+      "summary": "facileManager before 6.0.11 contains an sql injection vulnerability that allows unauthenticated attackers to inject SQL through POST parameter names in admin-servers.php client registration. Attackers can use the default account…"
+    },
+    {
       "cve": "CVE-2026-158535",
       "published": "2026-12-23",
       "score": 10.0,
       "summary": "A weakness has been identified in TOTOLINK N350RT 9.3.5u.6466_B20250825/9.3.5u.6468_84ad6c0_B20250827. Impacted is an unknown function of the file cstecgi.cgi. Executing a manipulation of the argument topicurl can lead to missing…"
-    },
-    {
-      "cve": "CVE-2026-158537",
-      "published": "2026-12-23",
-      "score": 10.0,
-      "summary": "A vulnerability was detected in Tenda FH1201 1.2.0.19(946). The impacted element is the function getwebuserpwd of the file /bin/httpd of the component Web Server. The manipulation of the argument mitPASSWORD results in improper a…"
     },
     {
       "cve": "CVE-2026-158539",
@@ -87,12 +93,6 @@
       "published": "2026-12-23",
       "score": 10.0,
       "summary": "A vulnerability was found in Tenda AC8 02.03.01.90_multi. Affected is an unknown function of the file /goform/setWizard. Performing a manipulation of the argument wifiSSID/wifiPwd results in stack-based buffer overflow. Remote ex…"
-    },
-    {
-      "cve": "CVE-2026-156354",
-      "published": "2026-12-22",
-      "score": 10.0,
-      "summary": "A flaw has been found in D-Link DCS-933L 1.14.11. This affects the function landap_change_idpassword of the component lanconfig. This manipulation causes os command injection. The attack can be initiated remotely. The exploit has…"
     }
   ],
   "sources": {
