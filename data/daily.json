@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-25",
-  "tip": "Stay curious and learn a little every day. Consistency beats cramming.",
+  "updated": "2026-12-26",
+  "tip": "Turn on multi-factor authentication everywhere. A stolen password alone should never be enough.",
   "kev": [
     {
       "cve": "CVE-2026-156442",
